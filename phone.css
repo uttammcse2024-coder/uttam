@@ -1,0 +1,7 @@
+/* link with project2 */
+@media (max-width: 1210px) {
+ body{
+   background: red !important ;
+   font-size: large !important;
+ }
+}

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED FOOD</title>
+    <link rel="stylesheet" href="phone.css">    <!--link here phone.css-->
+
+    <style>
+        /* I know process 
+        1  use float , overflow
+        2 use selector  (use flex)(for background use position, z-index, opacity)
+         */
+        body{
+            background: url("https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_960_720.jpg") no-repeat center center/cover;
+        }
+        #logo::before{
+            content: "";  /* for show */
+            background-color:white;
+            position:absolute; /* for position */
+            height: 16%;
+            width:100%;
+            z-index:-1;  /* show the text before background-color */
+            opacity: 0.2;  /* decrease and increase the background color */
+        }
+        .div1 img{
+            height: 60px;
+            width:60px;
+            border-radius: 100%;
+            padding:0;
+            margin: 0;
+        }
+     
+        #na1{
+            display: flex;
+    
+        }
+        ul{
+            display: flex;
+            margin-left:20px;
+        }
+        .class1{
+            margin: 0;
+            padding: 10px;
+            list-style: none;
+            text-decoration: underline;   /* for underline */
+            color: white;
+        }
+        .class1:hover{
+            color:black;
+            cursor: pointer;
+        }
+        h1 {
+            color:black; 
+            
+            font-family: 'Times New Roman', Times, serif;
+            
+        }
+        p{
+            color: black;
+            padding-left:5px;
+             font-family: 'Times New Roman';
+             font-size: 17px;
+        }
+        #home{
+            padding: 10px;
+        }
+        #order{
+            height: 70px;
+            width: 100px;
+            border-radius: 10%;
+            padding: 20px;
+          
+            margin-top:10px;
+            font-size: 15px;
+            margin-left: 110px;
+            border: 4px solid black;
+            
+        }
+        /* for background we use selector*/
+        #home::before{
+            content: "";
+            background-color: white;
+
+            position: absolute;
+            height: 200px;
+            width: 330px;
+            z-index: -1;
+            border-radius: 30px;
+          
+        }
+     
+        #order:hover{
+            background-color: gray;
+            cursor: pointer;
+        }
+        #home1{
+            color: black;
+          
+            font-size: 40px;
+             margin: auto;
+            height: 140px;
+            width: 140px;
+            /* background-color: black; */
+            border: 4px solid black;
+            border-radius: 30px;
+            padding-right: 50px;
+            padding-left: 50px;;
+            /* opacity: 0.1; */
+           
+        }
+      
+        .div2{
+            margin-left: 120px;
+            display: flex;
+        }
+        .class3{
+            height: 250px;
+            width:200px;
+           
+            
+            background-color: aliceblue;
+         
+            padding: 5px;
+            margin: 100px;
+         
+            border-radius: 20px;
+            border: 4px solid red;
+        }
+        
+        .div2 img{    /* for image */
+        width: 96px;
+        height: 96px;
+        border-radius: 5px;
+        display: block;
+        margin: auto;
+          
+        }
+        .services{
+            background-color: white;
+          
+        }
+   
+        .manu{
+            display: block;
+            margin: auto;
+            margin-top: 5px;
+        }
+        #clients1{
+            margin: 20px;
+        }
+        #home2{
+            font-size: 60px;
+            color: white;
+            height: 100px;
+            width: 100px;
+            margin: auto;
+        }
+        #clients2{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        .classclient-item{
+            height: 200px;
+            width:400px;
+            margin: 70px;
+            border: 4px solid black;
+            color: black;
+            background-color:gold;
+            border-radius: 40px;
+            opacity: 0.8;
+            
+        }
+    /* form */
+    #home3{
+      color: white;
+        font-size:30px;
+        height:70px;
+        width: 70px;
+        margin: auto;
+    }
+    form{
+        color: white;
+    }
+   
+ #form::before{
+    background:url("https://images.unsplash.com/photo-1550547660-d9450f859349");
+    content: "";
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    z-index: -1;
+    opacity: 1;
+   
+ }
+  form {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+ }
+input{
+    margin: 10px;
+}
+ .center{
+    display: block;
+    padding: 20px;
+    background-color: white;
+    width:100%;
+    height: 20px;
+    margin: auto;
+
+ }
+
+    </style>
+</head>
+<body>
+    <nav id="logo">
+        <div class="div1">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">   <!--image-->
+        </div>
+        <nav id="na1">
+            <ul>
+                <li class="class1">Home</li>
+                <li class="class1">Services us</li>
+                <li class="class1">About us</li>
+                <li class="class1">Contact us</li>
+            </ul>
+
+        </nav>
+  <section id="home">
+    <h1><strong>Welcome to my website</strong></h1>
+    <p>This a my page.Order now with great discount.<br>Order now with great food</p>
+    <button id="order">Order now</button>
+  </section>
+  <section class="services">
+    <h1 id="home1">Our Services</h1>
+    <div class="div2">
+        <div class="class3">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+            <button class="manu">veg</button>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="class3"> <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+        <button  class="manu">non veg</button>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="class3"> <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+        <button class="manu">Fast food</button>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        </div>
+    </div>
+  </section> <br>
+  <!-- clients -->
+   <section id="clients">
+    <div id="clients1">
+   <h1 id="home2"> Our clinets</h1> <br> <br>
+   <div id="clients2">
+    <div class="classclient-item">
+        <h2>Discount</h2>
+        <p>any four items and one item free. <br> for 5 days</p>
+    </div>
+    <div class="classclient-item">
+        <h2>Rating</h2>
+        <p>Our rating is very good. <br>See our page</p>
+    </div>
+    <div class="classclient-item">
+        <h2>Add anything</h2>
+        <p>
+            biriany aloo=15 <br>
+            raita=20 <br>
+            cold drink=20 <br>
+            ice cream=20 
+        </p>
+    </div>
+   </div>
+
+</div>
+</section>
+<section id="form">
+    <div>
+        <h1 id="home3">Contect us</h1>
+        <div>
+            <form backand="python">
+                Name: <input type="text"> 
+                Address: <input type="text"> 
+                Phone no:<input type="number">
+            </form>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="center">
+       <p>Copyright &copy; www.Fast food.com.All rights</p> 
+    </div>
+</footer>
+</body>
+</html>
